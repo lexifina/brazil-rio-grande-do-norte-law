@@ -1,0 +1,13 @@
+Source: Assembleia Legislativa do Estado do Rio Grande do Norte, https://www.al.rn.leg.br/ (read 2026-12-13)
+
+The site publishes no terms of use, legal notice or copyright page. /p/termos-de-uso returns HTTP 500 and /termos-de-uso returns HTTP 404. The footer carries no rights reservation.
+
+robots.txt (https://www.al.rn.leg.br/robots.txt, read 2026-12-13):
+    User-agent: *
+    Disallow:
+
+Brazilian federal law, Lei nº 9.610, de 19 de fevereiro de 1998, art. 8º, IV
+(https://www.planalto.gov.br/ccivil_03/leis/l9610.htm):
+"Não são objeto de proteção como direitos autorais de que trata esta Lei: ... IV - os textos de tratados ou convenções, leis, decretos, regulamentos, decisões judiciais e demais atos oficiais"
+
+The texts are taken from the PDFs published by the Assembly. They are the acts as enacted, not consolidated, because the site offers no consolidated text.

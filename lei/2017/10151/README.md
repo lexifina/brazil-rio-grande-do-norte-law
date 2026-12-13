@@ -1,0 +1,3 @@
+# LEI Nº 10.151, DE 24 DE JANEIRO DE 2017.
+
+Lei Ord. nº 10.151, de 24/01/2017 · https://www.al.rn.leg.br/storage/legislacao/2019/05/15/6acc0a5356203552d2a402685e369d71.pdf
